@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SNMTPTools", "SNMTPTools.csproj", "{76CB2487-B4D8-423B-B117-6D295FB5E32A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76CB2487-B4D8-423B-B117-6D295FB5E32A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76CB2487-B4D8-423B-B117-6D295FB5E32A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76CB2487-B4D8-423B-B117-6D295FB5E32A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76CB2487-B4D8-423B-B117-6D295FB5E32A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C4A95F0A-9339-496B-A826-9A5E8321D01F}
+	EndGlobalSection
+EndGlobal
