@@ -49,9 +49,6 @@ Please open an issue or pull request to discuss proposed changes.
 ---
 
 ## 📬 Contact
-📧 [your.email@example.com]  
-🌐 [your-website-or-github-url]
-
----
+📧 [cristiano.costa@outsystems.com]  ---
 
 > *"SNMPTools — Open, Simple, and Reliable Network Diagnostics for C#."*
