@@ -1,7 +1,8 @@
 # 🌐 SNMPTools
 
-**SNMPTools** is a C# library providing a suite of **network diagnostic tools** for reachability, DNS resolution, HTTP checks, TCP port testing, and route tracing.  
+**SNMPTools** is a C# library providing a suite of **network diagnostic tools** for reachability, DNS resolution, HTTP checks, and TCP port testing.  
 It’s designed for developers who need reliable, cross-platform utilities for network monitoring and troubleshooting.
+It features TCP Port Testing for Cloud Connector, other SNMP tools will not work under CloudConnector/Private Gateway
 
 ---
 
@@ -9,8 +10,7 @@ It’s designed for developers who need reliable, cross-platform utilities for n
 - 🌍 Ping hosts or URLs and measure round-trip time  
 - 🔌 Check if specific TCP ports are open  
 - 🔎 Resolve DNS hostnames to IP addresses  
-- 🌐 Retrieve HTTP status codes and response times  
-- 🛰️ Perform network traceroutes to destination hosts  
+- 🌐 Retrieve HTTP status codes and response times 
 
 ---
 
