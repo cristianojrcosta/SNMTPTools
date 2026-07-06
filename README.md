@@ -1,6 +1,6 @@
 # 🌐 NetDiagTools
 
-**NetDiagTools** (formerly SNMPTools) is a C# external logic library for **OutSystems ODC** providing a suite of **network diagnostic tools** — TCP port checks, DNS resolution, HTTP reachability, and HTTP status inspection — with first-class support for the OutSystems **Secure Gateway (Cloud Connector) chisel tunnels**.
+**NetDiagTools** (formerly SNMPTools) is a C# external logic library for **OutSystems ODC** providing a suite of **network diagnostic tools** — TCP port checks, DNS resolution, HTTP reachability, and HTTP status inspection — with first-class support for the OutSystems **Secure Gateway (Cloud Connector) tunnels**.
 
 Repository name (`SNMTPTools`) is legacy; the assembly, OSInterface, namespace, and consumer-facing types are all `NetDiagTools`.
 
